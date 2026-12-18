@@ -57,7 +57,11 @@ if [ ! -d "$AGENTS_SRC" ] && [ ! -d "$SKILLS_SRC" ]; then
   exit 1
 fi
 
-[ "$DRY_RUN" -eq 1 ] && log "== MODO DRY-RUN: nenhuma alteração será feita ==" || log "== Instalando em $CLAUDE_HOME =="
+if [ "$DRY_RUN" -eq 1 ]; then
+  log "== MODO DRY-RUN: nenhuma alteração será feita =="
+else
+  log "== Instalando em $CLAUDE_HOME =="
+fi
 log "Origem: $SRC_DIR"
 log "Backup (se necessário): $BACKUP_DIR"
 log ""
