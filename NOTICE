@@ -1,0 +1,20 @@
+Claude Architecture Framework
+Copyright (c) 2026 salexcarvalho
+Licenciado sob a licença MIT (ver LICENSE).
+
+Componentes de terceiros
+------------------------
+
+IBM Plex Sans e IBM Plex Serif
+  Arquivos: skills/architecture-presentation/assets/fonts/*.woff2
+  Copyright (c) 2017 IBM Corp. com Reserved Font Name "Plex".
+  Licença: SIL Open Font License, Version 1.1
+  Texto da licença: https://openfontlicense.org
+  Projeto: https://github.com/IBM/plex
+
+As fontes são incluídas em subconjuntos latin e latin-ext, formato woff2.
+Elas permanecem sob a SIL OFL 1.1, e não sob a
+licença MIT deste repositório.
+
+Este projeto não é afiliado, endossado ou patrocinado pela Anthropic.
+Claude e Claude Code são marcas da Anthropic.

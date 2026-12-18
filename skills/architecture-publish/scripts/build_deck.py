@@ -53,7 +53,7 @@ from pptx.oxml.ns import qn
 
 HERE = pathlib.Path(__file__).parent
 
-# paleta e tipografia do padrao Montreal
+# paleta e tipografia do padrao do cliente
 INK       = RGBColor(0x0F, 0x18, 0x17)
 INK2      = RGBColor(0x38, 0x4A, 0x47)
 MUTED     = RGBColor(0x61, 0x73, 0x6F)

@@ -1,5 +1,19 @@
 # Claude Architecture Framework
 
+> 7 subagentes e 19 skills do Claude Code que levantam, questionam, documentam e evoluem a arquitetura de qualquer repositório (ADR, C4, ISO/IEC/IEEE 42010), sem inventar nada.
+
+[English version](README.en.md) | Projeto independente, **não afiliado à Anthropic**.
+
+## Início rápido
+
+```bash
+git clone https://github.com/salexcarvalho/architecture.git && cd architecture
+bash install.sh --dry-run   # confere o que será instalado
+bash install.sh             # instala em ~/.claude/agents e ~/.claude/skills
+```
+
+Depois, em qualquer repositório, numa sessão do Claude Code: "Vamos construir a arquitetura inicial deste projeto."
+
 Conjunto global de subagentes e skills do Claude Code para levantar, analisar, questionar, propor, documentar, revisar e evoluir a arquitetura de qualquer repositório.
 
 O framework conhece o **método**, não o projeto. O contexto de cada projeto é descoberto no próprio repositório (código, docs, configs, migrations, CI/CD, git) e nas respostas do arquiteto, e fica salvo em `.architecture/` dentro do projeto.
@@ -65,6 +79,16 @@ Pré-requisitos do sistema: Python 3 com Pango (WeasyPrint), Node/npm, um Chromi
 - `.architecture/` — memória: `state.md`, `context.md`, `known-facts.md`, `assumptions.md`, `open-questions.md`, `decisions.md`, `risks.md`, `interview-log.md`, `reviews/`.
 - `docs/architecture/` — documentação (`01-context` a `10-roadmap`), criada só quando há conteúdo real.
 - `docs/arquitetura/` — documento de arquitetura em PDF (e o Markdown-fonte), gerado por `architecture-pdf`.
+
+## Publicação na wiki do Azure DevOps (opcional)
+
+A publicação em wiki do Azure DevOps (`architecture-publish`) e o deck para cliente (`architecture-presentation`) são **opcionais**. O núcleo do framework (descoberta, entrevista, ADR, documentação em `docs/architecture/` e PDF 42010) funciona só com o repositório e o Claude Code, sem Azure DevOps.
+
+## Licença
+
+[MIT](LICENSE). As fontes IBM Plex incluídas em `skills/architecture-presentation/assets/fonts/` seguem a SIL Open Font License 1.1 (ver [NOTICE](NOTICE)).
+
+Este projeto não é afiliado, endossado ou patrocinado pela Anthropic. Claude e Claude Code são marcas da Anthropic.
 
 ## Evolução do framework
 
